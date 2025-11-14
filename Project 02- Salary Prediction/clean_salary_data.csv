@@ -1,0 +1,94 @@
+,Job_Role,Company,Year_Joined,Experience,Qualification,Location,Salary
+0,Web Developer,Amazon,2016,,,Bangalore,400000
+1,Software Engineer,Microsoft,2005,ten,PhD,Chennai,400000
+2,Software Engineer,Amazon,2021,5,12th Pass,Bangalore,500000
+3,Web Developer,Accenture,2002,,PhD,Hyderabad,500000
+4,Web Developer,Accenture,1999,,Bachelors,,
+5,HR,Accenture,1996,9,,Mumbai,Ask For Salary
+6,Software Engineer,Wipro,2022,,Masters,Bangalore,Ask For Salary
+7,HR,Google,2013,,,Pune,"5,00,000"
+8,,TCS,2007,ten,Graduate,123,"4,00,000"
+9,Data Scientist,TCS,2017,,Graduate,Hyderabad,"5,00,000"
+10,Software Engineer,Infosys,2023,ten,Graduate,Chennai,
+11,Frontend Developer,TCS,2002,,Bachelors,Chennai,"4,00,000"
+12,Web Developer,,2002,,Masters,Hyderabad,"5,00,000"
+13,Backend Developer,,2009,,Masters,Bangalore,"4,00,000"
+14,Data Scientist,Google,2009,7,Masters,Delhi,"5,80,000"
+15,HR,Microsoft,2019,ten,,Mumbai,"4,00,000"
+16,Data Scientist,Accenture,2009,,Masters,123,"4,00,000"
+17,Data Analyst,Infosys,1997,,,,"5,00,000"
+18,Software Engineer,,1999,,Masters,Bangalore,Ask For Salary
+19,Data Analyst,TCS,2001,14,PhD,Delhi,"8,60,000"
+20,Data Scientist,Accenture,1996,27,Graduate,Delhi,"13,80,000"
+21,ML Engineer,Accenture,2017,,Masters,Bangalore,Ask For Salary
+22,Web Developer,Google,2023,ten,Masters,??,"4,00,000"
+23,ML Engineer,Microsoft,2010,ten,PhD,Chennai,"4,00,000"
+24,Frontend Developer,Google,2010,,Masters,,Ask For Salary
+25,Backend Developer,Infosys,2018,ten,Bachelors,123,"4,00,000"
+26,Software Engineer,TCS,2012,,,,abc123
+27,Data Scientist,Wipro,1995,ten,PhD,Delhi,"4,00,000"
+28,!!Dev,Accenture,2000,,Bachelors,Bangalore,"4,00,000"
+29,Web Developer,Google,2005,26,12th Pass,Hyderabad,"13,40,000"
+30,ML Engineer,Infosys,2003,,Graduate,,"4,00,000"
+31,Data Scientist,Google,2010,,,Mumbai,"4,00,000"
+32,Data Scientist,TCS,1996,,,Mumbai,"4,00,000"
+33,!!Dev,Wipro,2002,,Graduate,,"5,00,000"
+34,Frontend Developer,Google,2021,,Bachelors,Delhi,"4,00,000"
+35,!!Dev,Google,2014,,Bachelors,Chennai,"5,00,000"
+36,Frontend Developer,Accenture,2002,,,Pune,"4,00,000"
+37,Data Analyst,Microsoft,2017,ten,,Pune,"4,00,000"
+38,ML Engineer,Google,2019,,Bachelors,Chennai,abc123
+39,ML Engineer,Infosys,2004,,Bachelors,Chennai,"4,00,000"
+40,Frontend Developer,Infosys,2013,,PhD,Hyderabad,"5,00,000"
+41,Frontend Developer,Wipro,2001,,Masters,Delhi,"4,00,000"
+42,HR,Infosys,2002,19,Graduate,Hyderabad,"10,60,000"
+43,Software Engineer,Wipro,2014,13,Graduate,Pune,"9,20,000"
+44,HR,Amazon,2020,ten,,123,"4,00,000"
+45,Data Analyst,Wipro,2006,,PhD,Hyderabad,"4,00,000"
+46,Frontend Developer,Google,2005,,12th Pass,Mumbai,"5,00,000"
+47,ML Engineer,TCS,2017,,Bachelors,Chennai,"4,00,000"
+48,HR,Amazon,2008,ten,,??,"5,00,000"
+49,ML Engineer,Wipro,2005,ten,,Delhi,"5,00,000"
+50,HR,Amazon,2021,,,Mumbai,"5,00,000"
+51,,TCS,2005,,,??,"4,00,000"
+52,Developer,Google,2012,8,Graduate,Bangalore,"6,20,000"
+53,Data Analyst,Accenture,2011,18,PhD,123,Ask For Salary
+54,Data Analyst,Accenture,1997,,PhD,Mumbai,"4,00,000"
+55,HR,Microsoft,2019,,,??,"5,00,000"
+56,HR,Google,2020,20,Bachelors,Mumbai,"12,00,000"
+57,HR,Amazon,2017,,Bachelors,??,abc123
+58,HR,Amazon,2002,,12th Pass,Mumbai,"4,00,000"
+59,HR,Microsoft,2018,25,PhD,Chennai,"14,00,000"
+60,Data Analyst,TCS,2005,14,Graduate,Mumbai,
+61,Data Analyst,Google,2000,,PhD,Delhi,"5,00,000"
+62,!!Dev,Microsoft,1998,,Graduate,Chennai,"4,00,000"
+63,Web Developer,TCS,2004,,Bachelors,Delhi,"4,00,000"
+64,Software Engineer,Amazon,2006,ten,PhD,,"4,00,000"
+65,Data Analyst,Amazon,2004,15,12th Pass,Hyderabad,"9,00,000"
+66,Data Analyst,Google,1996,20,Bachelors,Delhi,"11,00,000"
+67,Backend Developer,Amazon,2017,,12th Pass,Chennai,"4,00,000"
+68,HR,Google,1998,ten,Masters,??,"4,00,000"
+69,Web Developer,Microsoft,2000,ten,,Chennai,"4,00,000"
+70,ML Engineer,Google,1998,,PhD,Chennai,"5,00,000"
+71,Web Developer,Google,1996,,Bachelors,Chennai,"5,00,000"
+72,Frontend Developer,Microsoft,2004,,PhD,Pune,"5,00,000"
+73,Software Engineer,TCS,2018,7,B.Tech,Pune,750000
+74,Data Analyst,Infosys,2020,5,M.Sc,Bangalore,580000
+75,Web Developer,Google,2015,10,B.Tech,Mumbai,1500000
+76,ML Engineer,Amazon,2019,6,M.Tech,Chennai,1350000
+77,System Administrator,IBM,2010,15,B.Sc,Delhi,900000
+78,Database Admin,Wipro,2017,8,MCA,Hyderabad,680000
+79,Software Engineer,Capgemini,2012,13,B.Tech,Noida,1100000
+80,Data Analyst,Microsoft,2016,9,M.Tech,Bangalore,1050000
+81,Web Developer,TCS,2021,4,B.Sc,Pune,500000
+82,ML Engineer,Google,2013,12,PhD,Mumbai,1800000
+83,System Administrator,Infosys,2019,6,B.Tech,Delhi,800000
+84,Database Admin,Amazon,2018,7,M.Tech,Hyderabad,990000
+85,Software Engineer,Wipro,2022,3,B.Tech,Chennai,450000
+86,Data Analyst,IBM,2015,10,M.Sc,Bangalore,950000
+87,Web Developer,Capgemini,2016,9,B.Sc,Noida,880000
+88,ML Engineer,TCS,2011,14,M.Tech,Mumbai,1600000
+89,System Administrator,Microsoft,2020,5,B.Sc,Pune,700000
+90,Database Admin,Infosys,2008,17,MCA,Hyderabad,1250000
+91,Software Engineer,Google,2014,11,B.Tech,Delhi,1400000
+92,Data Analyst,Amazon,2007,18,M.Sc,Bangalore,1350000
